@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>مني ليوسف ويوسف لمني معروفة يعني 😂♥️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body,html{height:100vh;width:100vw;overflow:hidden;background:linear-gradient(135deg,#ff9eca,#ff6bce,#ff8fe0);font-family:'Cairo',sans-serif;color:#fff;}
+        #login{position:fixed;inset:0;background:rgba(0,0,0,0.9);backdrop-filter:blur(25px);z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+        input,button{font-size:26px;padding:18px;border-radius:50px;border:none;margin:12px;width:85%;max-width:380px;box-shadow:0 8px 20px rgba(0,0,0,0.4);}
+        input{background:rgba(255,255,255,0.2);color:#fff;text-align:center;}
+        input::placeholder{color:#fff9;}
+        button{background:#ff6bce;color:#fff;cursor:pointer;}
+        .page{display:none;flex-direction:column;align-items:center;justify-content:flex-start;height:100vh;padding:20px 15px;overflow-y:auto;}
+        .page.active{display:flex;}
+        .header{font-size:2.6em;margin:15px 0 25px;font-weight:900;text-shadow:0 3px 12px rgba(0,0,0,0.5);}
+        .content{background:rgba(255,255,255,0.18);backdrop-filter:blur(15px);padding:18px;border-radius:30px;box-shadow:0 25px 60px rgba(0,0,0,0.5);width:92%;max-width:520px;margin:10px 0;}
+        .content img,.content video{width:100%;border-radius:25px;max-height:58vh;object-fit:contain;box-shadow:0 15px 40px rgba(0,0,0,0.6);}
+        .text{font-size:2.2em;line-height:1.8;text-align:center;margin:25px 15px;font-weight:800;}
+        #nextBtn{display:none;position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:#ff6bce;color:#fff;padding:18px 90px;border-radius:60px;font-size:2.7em;cursor:pointer;box-shadow:0 20px 50px rgba(255,107,206,0.7);z-index:98;transition:0.4s;}
+        #nextBtn.active{display:block;}
+        #nextBtn:hover{transform:translateX(-50%) scale(1.12);}
+        .final{font-size:2.3em;line-height:2;text-align:center;padding:35px;background:rgba(0,0,0,0.45);border-radius:35px;margin:20px 15px;}
+    </style>
+</head>
+<body>
+
+<!-- الأغنية تشغل أوتوماتيك -->
+<audio id="song" autoplay loop>
+    <source src="https://files.catbox.moe/k83lu6.mp4" type="audio/mpeg">
+</audio>
+
+<!-- الباسوورد -->
+<div id="login">
+    <h2 style="font-size:3em;margin-bottom:30px;">ادخلي الباسوورد يا قمر 💕</h2>
+    <input type="password" id="p" placeholder="••••••••">
+    <button onclick="check()">دخلي يا روحي</button>
+</div>
+
+<div id="pages">
+
+    <!-- صفحة 1 -->
+    <div class="page active">
+        <div class="header">مني ليوسف ويوسف لمني معروفة يعني 😂♥️</div>
+        <div class="text">
+            حبيبتي وروحي وكل حياتي صديقة عمري ورفيقة دربي ؛ حب عمري وحياتي وكل حاجه بتمناها في الدنيا<br>
+            بحبك ومش بمزاجي وحبك جوايا بيزيد كل يوم عمره م قل ولا نقص كل يوم حبك فقلبي بيزيد معنديش اغلي منك فالدنيا يا كل الدنيا♥️♥️<br>
+            تعالي نفتكر كام حاجه مع بعض ونرجع ذكرياتنا سوا♥️
+        </div>
+    </div>
+
+    <!-- الصور + الكلام -->
+    <div class="page">
+        <div class="header">مني ليوسف ويوسف لمني معروفة يعني 😂♥️</div>
+        <div class="content"><img src="https://i.ibb.co/prfgKr8g/Whats-App-Image-2025-12-06-at-11-22-01-PM.jpg"></div>
+        <div class="text">اول صورة تجمعنا صدفة♥️</div>
+    </div>
+
+    <div class="page">
+        <div class="header">مني ليوسف ويوسف لمني معروفة يعني 😂♥️</div>
+        <div class="content"><img src="https://i.ibb.co/kgZbMQ3w/Whats-App-Image-2025-12-06-at-11-22-16-PM.jpg"></div>
+        <div class="text">اول مرة قولتلك فيها بحبك♥️</div>
+    </div>
+
+    <div class="page">
+        <div class="header">مني ليوسف ويوسف لمني معروفة يعني 😂♥️</div>
+        <div class="content"><img src="https://i.ibb.co/hJ40kx9j/Whats-App-Image-2025-12-06-at-11-22-32-PM.jpg"></div>
+        <div class="text">اول عيد ميلاد ليكي مع بعض♥️</div>
+    </div>
+
+    <div class="page">
+        <div class="header">مني ليوسف ويوسف لمني معروفة يعني 😂♥️</div>
+        <div class="content"><img src="https://i.ibb.co/m55h3RNb/Whats-App-Image-2025-12-06-at-11-23-06-PM.jpg"></div>
+        <div class="text">يوم عمري م هنساه♥️</div>
+    </div>
+
+    <div class="page">
+        <div class="header">مني ليوسف ويوسف لمني معروفة يعني 😂♥️</div>
+        <div class="content"><img src="https://i.ibb.co/VpDDwMdB/Whats-App-Image-2025-12-06-at-11-23-32-PM.jpg"></div>
+        <div class="text">احلي حاجه حصلتلي في الدنيا</div>
+    </div>
+
+    <div class="page">
+        <div class="header">مني ليوسف ويوسف لمني معروفة يعني 😂♥️</div>
+        <div class="content"><img src="https://i.ibb.co/Zzk7dVZX/Whats-App-Image-2025-12-06-at-11-23-48-PM.jpg"></div>
+        <div class="text">عمري ف حياتي م هنسي اليوم اللي كنت مستنية بفارغ الصبر وهفضل متمسك باليوم دا لحد م تبقي بفستانك الابيض وبنتصور نفس الصور</div>
+    </div>
+
+    <!-- الفيديو بدون صوت -->
+    <div class="page">
+        <div class="header">مني ليوسف ويوسف لمني معروفة يعني 😂♥️</div>
+        <div class="content">
+            <video controls autoplay loop muted>
+                <source src="https://files.catbox.moe/5hfnlk.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <!-- الرسالة المهمة -->
+    <div class="page">
+        <div class="header">مني ليوسف ويوسف لمني معروفة يعني 😂♥️</div>
+        <div class="final">
+            رسالة مهمة اوي اوي قبل م تقفلي<br><br>
+            انا معنديش اغلي منك فالدنيا حقك عليا من اي حاجه قديمة او اي حاجه حصلت مبتمناش حاجه ف الدنيا قد م بتمني اننا نرجع مع بعض زي م كنا محلتيش غيرك انتي ومش عايز غيرك م الدنيا عايزك تعرفي اني مش بس بحبك انا مقدرش علي بعدك ولا اقدر اعيش منغيرك انتي ليا كل حاجه مش هسيبك لغيري ومش هسكت غير لما ربنا يقدرني ويتقفل علينا باب واحد بتمني اليوم اللي كان مجرد حلم اول م عرفنا بعض ودلوقتي الحلم قرب اوي اوي مش عايز غيرك م الدنيا ياللي مقدرش اعيش منغيرك ف الدنيا♥️♥️
+        </div>
+    </div>
+
+    <!-- الرسالة الأخيرة -->
+    <div class="page">
+        <div class="header">مني ليوسف ويوسف لمني معروفة يعني 😂♥️</div>
+        <div class="final">
+            بحبك اوي اوي ي منوشتي ومعنديش اغلي منك فالدنيا عايزك تعرفي اني محبتش حاجه ف الدنيا قد م حبيتك انتي ي نور عيني<br><br>
+            باااي👋🏻😘
+        </div>
+    </div>
+
+</div>
+
+<button id="nextBtn" class="active" onclick="next()">التالي ➜</button>
+
+<script>
+const pass = "10102020";
+let cur = 0;
+const pages = document.querySelectorAll('.page');
+
+function check(){
+    if(document.getElementById('p').value === pass){
+        document.getElementById('login').style.display='none';
+        document.getElementById('song').play();
+        pages[0].classList.add('active');
+        document.getElementById('nextBtn').classList.add('active');
+    } else alert("الباسوورد غلط يا قلبي ♥️");
+}
+
+function next(){
+    pages[cur].classList.remove('active');
+    cur++;
+    pages[cur].classList.add('active');
+    if(cur === pages.length - 1){
+        document.getElementById('nextBtn').classList.remove('active');
+    }
+}
+</script>
+</body>
+</html>
